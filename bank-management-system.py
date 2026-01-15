@@ -110,7 +110,7 @@ def menu():
         elif choice == "4":
             check_balance()
         elif choice == "5":
-            print("🙏 Thank you for using Bank System")
+            print("Thank you for using Bank System")
             break
         else:
             print("Invalid Choice")
